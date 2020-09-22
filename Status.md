@@ -1,0 +1,3 @@
+O comando git status mostra o estado do desenvolvimento no git, como exemplo o status mostra arquivos modificados e arquivos que não estão no histórico do git(não estão adicionados na sua linha do tempo)(não foram adicionados na área especial para commit criada quando se usa git add), sendo assim o git status ajuda a mostrar o desenvolvimento total com um olhar macro acerca dos arquivos gerais do projeto.
+
+Créditos: Erick Eduardo
