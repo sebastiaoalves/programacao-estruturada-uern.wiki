@@ -3,4 +3,4 @@ A biblioteca iostream é usada para implementar recursos de entrada e saída, co
 
 
 
-Créditos: Jorge Henrique Cavalcante Barreto
+Jorge Henrique Cavalcante Barreto
