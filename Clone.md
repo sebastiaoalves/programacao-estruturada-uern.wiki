@@ -1,0 +1,1 @@
+Como a própria palavra diz é um clone. Esse comando serve para você clonar repositórios de uma outra pessoa. No github você pode clonar repositórios digitando no console do seu sistema operacional git clone URL_DO_REPOSITORIO. A ideia de um git clone, é realmente clonar um repositório, ou seja, é como se você fizesse o download de um repositório do Github para sua máquina.
