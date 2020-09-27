@@ -5,5 +5,5 @@
 * Um bom exemplo de onde foi aplicado é o Google Mail e Google Maps em 2004 onde foi incorporado.
 * Onde podemos encontra-lo?
 * Se você participou de votações, avaliações ou formulários ou chats provavelmente o  AJAX foi utilizado . No chat para salvar as mensagens para que não desapareçam.
-Um exemplo de como funciona 
-![](http://behstant.com/blog/wp-content/uploads/2013/11/ajax_search.png)
+* Um exemplo de como funciona 
+* ![](http://behstant.com/blog/wp-content/uploads/2013/11/ajax_search.png)
