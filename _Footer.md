@@ -1,0 +1,1 @@
+http://behstant.com/blog/wp-content/uploads/2013/11/ajax_search.png
