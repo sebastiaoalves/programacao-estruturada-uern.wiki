@@ -4,8 +4,6 @@ Exemplo:
 
 #include <iostream> 
 
-using namespace std;
-
 int main()
 {
    std::cout << "Flamengo, maior time do mundo" << std::endl;
