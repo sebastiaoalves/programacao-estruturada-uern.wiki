@@ -1,0 +1,3 @@
+Esse princípio originou uma série de papéis novos em times ágeis como o Product Owner no Scrum, o Service Request Manager no Kanban e o Cliente no Extreme Programming. O trabalho de equipe na área de programação é muito importante, pois a equipe por trás da criação do projeto deve está constantemente em diálogo com as pessoas de negocio, porque assim o cliente final estará por dentro de tudo o que está acontecendo, seja uma baixa no projeto ou a conclusão do mesmo. 
+
+Créditos: Jan Carlos.
