@@ -2,14 +2,14 @@
 
 Exemplo: 
 
-#include<iostream> 
+`#include<iostream> `
 
-int main()
-{
-   std::cout << "Flamengo, maior time do mundo" << std::endl;
+`int main()`
+`{`
+   `std::cout << "Flamengo, maior time do mundo" << std::endl;`
    
    
-   return 0;
-}
+   `return 0;`
+`}`
 
 Créditos: Jan Carlos.
