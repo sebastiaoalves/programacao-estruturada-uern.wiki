@@ -9,4 +9,4 @@ Crédito: Paulo Fanin
 
 
 
- `.Referente ao vídeo Clean Code // Dicionário do programador`
+Referente ao vídeo Clean Code // Dicionário do programador
