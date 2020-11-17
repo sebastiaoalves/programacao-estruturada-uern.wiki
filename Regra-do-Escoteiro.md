@@ -1,0 +1,3 @@
+No escotismo, a organização do espaço coletivo é o alvo comum, nesse conceito a limpeza é uma diretriz e também seguido pelo Clean Code como regra para ter um bom software; clarificar o máximo possível o software, desde quando você utilizou-se dele. Assim, a otimização do software sempre é realizável.
+
+Exemplo: Código com diversas funções desempenhando uma única tarefa ou variáveis repetidas, podem ser simplificadas em uma única função e a definição de uma constante.
