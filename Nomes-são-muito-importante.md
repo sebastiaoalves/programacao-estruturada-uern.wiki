@@ -7,3 +7,5 @@ um nome bem descritivo, mesmo que seja grande, irá possibilitar uma melhor comp
 Para finalizar, é recomendável que:
 Métodos ou Funções: devem ter nome de verbos, para assim, expressar quais são suas finalidades;
 Classes e Objetos: deve ser utilizado substantivos.
+
+Créditos: José Fagner Alves da Silva 
